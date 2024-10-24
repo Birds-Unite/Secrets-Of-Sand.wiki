@@ -4,4 +4,9 @@ Welcome to the Secrets-Of-Sand wiki!
 
 Overview - 
 
-The Secrets of Sand addon enhances the Minecraft experience by introducing new elements that enrich exploration and survival gameplay. Designed for players who appreciate a vanilla-style experience, this addon features new blocks, powerful weapons, unique food items, and potion ingredients.
+On This Page You will find a complete guide of Secrets of Sand Addon for Bedrock Edition.
+
+Index - 
+Installation Guide
+Setting-up world
+Features of Secrets Of Sand
