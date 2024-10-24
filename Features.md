@@ -1,14 +1,12 @@
 # Features
 
+### Items
+
+This Is A list of all the newly added items in Secrets Of Sand
+
 <details>
-<summary>Click to expand</summary>
+<summary>Soul Essence</summary>
 
-### Hidden Content
 
-This is the content that will be revealed when you click "Click to expand." You can include any Markdown content here.
-
-- List Item 1
-- List Item 2
-- **Bold Text**
   
 </details>
