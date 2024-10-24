@@ -1,21 +1,32 @@
-# Sidebar
+<!-- sidebar.md -->
 
-## Sections
+# Wiki Sidebar
 
-- [Introduction](https://github.com/Birds-Unite/Secrets-Of-Sand/wiki/About)
-- [Getting Started](#getting-started)
-- [Features](#features)
-    - [Feature 1](#feature-1)
-    - [Feature 2](#feature-2)
-- [Installation](#installation)
-- [Usage](#usage)
-- [Crafting Recipes](#crafting-recipes)
-- [Armor Trims](#armor-trims)
-- [Credits](#credits)
+## Main Sections
+- [Home / Overview](home.md)
+- [Installation Guide](installation.md)
+- [Getting Started](getting-started.md)
+- [Features](features.md)
+    - [Crafting Recipes](crafting-recipes.md)
+    - [Items](items.md)
+    - [Blocks](blocks.md)
+    - [Entities / Mobs](entities.md)
+    - [Armor & Weapons](armor-weapons.md)
+    - [Potions & Effects](potions-effects.md)
+    - [Mechanics](mechanics.md)
+    - [Loot Tables](loot-tables.md)
+    - [Commands](commands.md)
 
-## Quick Links
+## Support and Development
+- [Changelog / Updates](changelog.md)
+- [Frequently Asked Questions (FAQ)](faq.md)
+- [Bug Reports / Issues](bugs.md)
+- [Contributing](contributing.md)
+- [Credits](credits.md)
 
-- [Official Wiki](https://example.com/wiki)
-- [GitHub Repo](https://github.com/example/repo)
-- [Contact](mailto:support@example.com)
-
+## Miscellaneous
+- [Lore / Story](lore.md)
+- [Gallery](gallery.md)
+- [Tutorials](tutorials.md)
+- [Links](links.md)
+- [Community Page](community.md)
