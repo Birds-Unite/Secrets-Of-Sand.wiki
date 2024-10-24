@@ -4,7 +4,7 @@
 - [Home / Overview](https://github.com/Birds-Unite/Secrets-Of-Sand/wiki)
 - [Installation Guide](https://github.com/Birds-Unite/Secrets-Of-Sand/wiki/Installation-Guide)
 - [Getting Started](https://github.com/Birds-Unite/Secrets-Of-Sand/wiki/Getting-Started)
-- [Features](features.md)
+- [Features](https://github.com/Birds-Unite/Secrets-Of-Sand/wiki/Features)
     - [Crafting Recipes](crafting-recipes.md)
     - [Items](items.md)
     - [Blocks](blocks.md)
