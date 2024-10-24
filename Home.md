@@ -5,4 +5,5 @@ Welcome to the Secrets-Of-Sand wiki!
 Overview - 
 
 On This Page You will find a complete guide of Secrets of Sand Addon for Bedrock Edition.
+
 Use the sidebar to navigate to what you are looking for
