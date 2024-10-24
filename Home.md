@@ -7,6 +7,6 @@ Overview -
 On This Page You will find a complete guide of Secrets of Sand Addon for Bedrock Edition.
 
 Index - 
-Installation Guide
-Setting-up world
-Features of Secrets Of Sand
+* Installation Guide
+* Setting-up world
+* Features of Secrets Of Sand
