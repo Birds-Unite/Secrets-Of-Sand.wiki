@@ -2,7 +2,7 @@
 
 ## Sections
 
-- [Introduction](#introduction)
+- [Introduction](https://github.com/Birds-Unite/Secrets-Of-Sand/wiki/About)
 - [Getting Started](#getting-started)
 - [Features](#features)
     - [Feature 1](#feature-1)
