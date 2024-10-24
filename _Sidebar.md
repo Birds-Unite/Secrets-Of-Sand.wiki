@@ -1,9 +1,7 @@
-<!-- sidebar.md -->
-
 # Wiki Sidebar
 
 ## Main Sections
-- [Home / Overview](home.md)
+- [Home / Overview](https://github.com/Birds-Unite/Secrets-Of-Sand/wiki)
 - [Installation Guide](installation.md)
 - [Getting Started](getting-started.md)
 - [Features](features.md)
