@@ -5,6 +5,8 @@
 This Is A list of all the newly added items in Secrets Of Sand
 
 <details>
+<summery>Item List</summery>
+<details>
 <summary>Soul Essence</summary>
 
 # ![soul essence](https://github.com/user-attachments/assets/33129bfd-2438-4885-ab23-ab7bf2be93eb)
@@ -297,4 +299,6 @@ This Is A list of all the newly added items in Secrets Of Sand
 **Lore**:  
 * *The drakness currupted this hurb but not completly*
   
+</details>
+
 </details>
