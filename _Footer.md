@@ -6,12 +6,6 @@ This project is licensed under the **Fair Use License**. You may use portions of
 
 ---
 
-## 💻 Contributing
-
-We welcome contributions to this project! Feel free to open issues or submit pull requests on [GitHub](https://github.com/your-username/your-repository).
-
----
-
 ## 👥 Contributors
 
 - **Luciousinferno** - [GitHub](https://github.com/Luciousinferno)
@@ -29,8 +23,8 @@ We welcome contributions to this project! Feel free to open issues or submit pul
 
 ## 📞 Contact Us
 
-For any inquiries, feel free to reach out via email: [support@yourproject.com](mailto:support@yourproject.com)
+For any inquiries, feel free to reach out via email: [contact.peskybirds@gmail.com](mailto:contact.peskybirds@gmail.com)
 
 ---
 
-© 2024 Luciousinferno. All rights reserved.
+© 2024 Pesky birds. All rights reserved.
