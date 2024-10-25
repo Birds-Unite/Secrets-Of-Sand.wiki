@@ -29,7 +29,7 @@ This Is A list of all the newly added items in Secrets Of Sand
 <details>
 <summary>Mistry Trinket</summary>
 
-# ![soul essence](https://github.com/user-attachments/assets/33129bfd-2438-4885-ab23-ab7bf2be93eb)
+# ![trinket](https://github.com/user-attachments/assets/249761d3-0a3e-488e-998b-743623e7d25d)
 
 
 # Item: **Mistry Trinket**
@@ -51,7 +51,7 @@ This Is A list of all the newly added items in Secrets Of Sand
 <details>
 <summary>Heroes Sword</summary>
 
-# ![Heroes Sword](https://github.com/user-attachments/assets/33129bfd-2438-4885-ab23-ab7bf2be93eb)
+# ![sword](https://github.com/user-attachments/assets/35976c7f-60b9-44a7-8d76-b31c0cfd2fe5)
 
 
 # Item: **Heroes Sword**
@@ -73,7 +73,7 @@ This Is A list of all the newly added items in Secrets Of Sand
 <details>
 <summary>Galoop Berry</summary>
 
-# ![Galoop Berry](https://github.com/user-attachments/assets/33129bfd-2438-4885-ab23-ab7bf2be93eb)
+# ![galoop berry in frame](https://github.com/user-attachments/assets/c8aafc34-1013-4897-84db-fa758b18f114)
 
 
 # Item: **Galoop Berry**
@@ -95,7 +95,7 @@ This Is A list of all the newly added items in Secrets Of Sand
 <details>
 <summary>Kalom Pod</summary>
 
-# ![Kalom Pod](https://github.com/user-attachments/assets/33129bfd-2438-4885-ab23-ab7bf2be93eb)
+# ![kaom pod in frame](https://github.com/user-attachments/assets/26ad28cc-a40b-40e2-82dc-e7a2747c3132)
 
 
 # Item: **Kalom Pod**
@@ -117,7 +117,7 @@ This Is A list of all the newly added items in Secrets Of Sand
 <details>
 <summary>Meiloorian</summary>
 
-# ![Meiloorian](https://github.com/user-attachments/assets/33129bfd-2438-4885-ab23-ab7bf2be93eb)
+# ![meilooruian in frame](https://github.com/user-attachments/assets/0019853e-8552-4158-ba47-c27bf41d00c9)
 
 
 # Item: **Meiloorian**
@@ -139,7 +139,7 @@ This Is A list of all the newly added items in Secrets Of Sand
 <details>
 <summary>Brooken Wheel</summary>
 
-# ![Brooken Wheel](https://github.com/user-attachments/assets/33129bfd-2438-4885-ab23-ab7bf2be93eb)
+# ![broken wheel](https://github.com/user-attachments/assets/2264a8af-ecf3-488e-abec-5ae53eb0f008)
 
 
 # Item: **Brooken Wheel**
@@ -161,7 +161,7 @@ This Is A list of all the newly added items in Secrets Of Sand
 <details>
 <summary>Slime Oil</summary>
 
-# ![Slime Oil](https://github.com/user-attachments/assets/33129bfd-2438-4885-ab23-ab7bf2be93eb)
+# ![slime oil](https://github.com/user-attachments/assets/a9633467-4844-464d-a99e-15e6be663127)
 
 
 # Item: **Slime Oil**
@@ -183,7 +183,7 @@ This Is A list of all the newly added items in Secrets Of Sand
 <details>
 <summary>Wood Bark</summary>
 
-# ![Wood Bark](https://github.com/user-attachments/assets/33129bfd-2438-4885-ab23-ab7bf2be93eb)
+# ![wood bark](https://github.com/user-attachments/assets/76d21c85-dd10-4f41-93ad-ea9027c67e36)
 
 
 # Item: **Wood Bark**
@@ -205,7 +205,7 @@ This Is A list of all the newly added items in Secrets Of Sand
 <details>
 <summary>Sage Flower</summary>
 
-# ![Sage Flower](https://github.com/user-attachments/assets/33129bfd-2438-4885-ab23-ab7bf2be93eb)
+# ![sage flower](https://github.com/user-attachments/assets/d69bcca6-4ee0-4766-a8ce-e14e309c5677)
 
 
 # Item: **Sage Flower**
@@ -227,7 +227,7 @@ This Is A list of all the newly added items in Secrets Of Sand
 <details>
 <summary>Twisted Hurb</summary>
 
-# ![Twisted Hurb](https://github.com/user-attachments/assets/33129bfd-2438-4885-ab23-ab7bf2be93eb)
+# ![twisted hurv](https://github.com/user-attachments/assets/4c1eddde-880a-4129-bf87-bb59843a6ef5)
 
 
 # Item: **Twisted Hurb**
@@ -249,7 +249,7 @@ This Is A list of all the newly added items in Secrets Of Sand
 <details>
 <summary>Sage's Brew</summary>
 
-# ![Sage's Brew](https://github.com/user-attachments/assets/33129bfd-2438-4885-ab23-ab7bf2be93eb)
+# ![sages brew](https://github.com/user-attachments/assets/eedebd91-f07b-4fa3-b0f9-a66c8ff643d4)
 
 
 # Item: **Sage's Brew**
@@ -271,7 +271,7 @@ This Is A list of all the newly added items in Secrets Of Sand
 <details>
 <summary>Moon Mix</summary>
 
-# ![Moon Mix](https://github.com/user-attachments/assets/33129bfd-2438-4885-ab23-ab7bf2be93eb)
+# ![moon mix](https://github.com/user-attachments/assets/f87e4e32-dd60-4dcf-a60d-75bb110af2f4)
 
 
 # Item: **Moon Mix**
@@ -293,7 +293,7 @@ This Is A list of all the newly added items in Secrets Of Sand
 <details>
 <summary>Twisted Hurb Potion</summary>
 
-# ![Twisted Hurb Potion](https://github.com/user-attachments/assets/33129bfd-2438-4885-ab23-ab7bf2be93eb)
+# ![twisted hurb potion](https://github.com/user-attachments/assets/4fe1acb3-1496-4427-b971-1f3609b8d6a2)
 
 
 # Item: **Twisted Hurb Potion**
