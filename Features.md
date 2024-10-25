@@ -9,20 +9,19 @@ This Is A list of all the newly added items in Secrets Of Sand
 
 # ![soul essence](https://github.com/user-attachments/assets/33129bfd-2438-4885-ab23-ab7bf2be93eb)
 
-
 # Item: **Soul Essence**
 
 **Description**:  
-* *Soul Essence is a vital ingredient for crafting treasure sand blocks.*
+*Soul Essence is a vital ingredient for crafting treasure sand blocks.*
 
 **How to Obtain**:  
-* When you defeat a zombie, Husk or a Drowned, It will have a chance of dropping a Soul Essence, Drop rates are different for each mob*
+*When you defeat a zombie, husk, or drowned, there is a chance of dropping Soul Essence. Drop rates vary for each mob.*
 
 **Usage**:  
-* Used in crafting the **Mystery Trinket**
+*Used in crafting the **Mystery Trinket**.*
 
 **Lore**:  
-* Once the life force of the fallen, Soul Essence now offers opportunities for those brave enough to seek it.*
+*Once the life force of the fallen, Soul Essence now offers opportunities for those brave enough to seek it.*
   
 </details>
 
@@ -31,20 +30,19 @@ This Is A list of all the newly added items in Secrets Of Sand
 
 # ![trinket](https://github.com/user-attachments/assets/249761d3-0a3e-488e-998b-743623e7d25d)
 
-
 # Item: **Mistry Trinket**
 
 **Description**:  
-* *Mistry Trinket is a ingredient for crafting treasure sand blocks(Common).*
+*Mistry Trinket is an ingredient for crafting common treasure sand blocks.*
 
 **How to Obtain**:  
-* You can craft it using soul essence and some paper*
+*Crafted using Soul Essence and paper.*
 
 **Usage**:  
-* Used in crafting the **Treasure sand (Common)**
+*Used in crafting **Treasure Sand (Common)**.*
 
 **Lore**:  
-* Once the life force of the Evil creatures has now become a ingedient for you pleasure*
+*Once the essence of fallen creatures, now repurposed into an ingredient for unlocking ancient treasures.*
   
 </details>
 
@@ -53,20 +51,19 @@ This Is A list of all the newly added items in Secrets Of Sand
 
 # ![sword](https://github.com/user-attachments/assets/35976c7f-60b9-44a7-8d76-b31c0cfd2fe5)
 
-
 # Item: **Heroes Sword**
 
 **Description**:  
-* *Gibrish*
+*The Heroes Sword is a legendary weapon that can defeat most enemies in one hit.*
 
 **How to Obtain**:  
-* *Gibrish*
+*This item is extremely rare and can only be found in Legendary Treasure Sand Loot.*
 
 **Usage**:  
-* Used in crafting the **Heroes Sword2**
+*Used in combat. Deals massive damage to most enemies.*
 
 **Lore**:  
-* *gibrish*
+*Forged by the legendary hero of old, this sword is said to have been used to protect the ancient treasures of the world.*
   
 </details>
 
@@ -75,64 +72,61 @@ This Is A list of all the newly added items in Secrets Of Sand
 
 # ![galoop berry in frame](https://github.com/user-attachments/assets/c8aafc34-1013-4897-84db-fa758b18f114)
 
-
 # Item: **Galoop Berry**
 
 **Description**:  
-* *Gibrish*
+*The Galoop Berry is a rare fruit that grants the player Night Vision when consumed.*
 
 **How to Obtain**:  
-* *Gibrish*
+*It can be Obtained in Treasure sand loot*
 
 **Usage**:  
-* Used in crafting the **2**
+*Eating the berry grants the player Night Vision for a short period (40 sec).*
 
 **Lore**:  
-* *gibrish*
+*Legends say the Galoop Berry was used by ancient explorers to navigate the darkest caves.*
   
 </details>
 
 <details>
 <summary>Kalom Pod</summary>
 
-# ![kaom pod in frame](https://github.com/user-attachments/assets/26ad28cc-a40b-40e2-82dc-e7a2747c3132)
-
+# ![kalom pod in frame](https://github.com/user-attachments/assets/26ad28cc-a40b-40e2-82dc-e7a2747c3132)
 
 # Item: **Kalom Pod**
 
 **Description**:  
-* *Gibrish*
+*The Kalom Pod is a nutritious food item that grants both Saturation and Speed buffs when consumed.*
 
 **How to Obtain**:  
-* *Gibrish*
+*It can be obtained from Treasure sand Loot*
 
 **Usage**:  
-* Used in crafting the **Kalom Pod2**
+*Consuming it grants the player extra Saturation and Speed for a short duration. (30 sec)*
 
 **Lore**:  
-* *gibrish*
+*The Kalom Pod was once used by ancient warriors to sustain themselves during long battles.*
   
 </details>
 
 <details>
 <summary>Meiloorian</summary>
 
-# ![meilooruian in frame](https://github.com/user-attachments/assets/0019853e-8552-4158-ba47-c27bf41d00c9)
-
+# ![meiloorian in frame](https://github.com/user-attachments/assets/0019853e-8552-4158-ba47-c27bf41d00c9)
 
 # Item: **Meiloorian**
 
 **Description**:  
-* *Gibrish*
+*The Meiloorian is a powerful fruit that grants Strength and Haste when eaten.*
 
 **How to Obtain**:  
-* *Gibrish*
+*Can be found in rare and legendary Treasure sand, drop rates vary depending on the sand block.*
 
 **Usage**:  
-* Used in crafting the **Meiloorian2**
+*Eating the Meiloorian grants the player Strength (40 sec) and Haste (120) buffs*
 
 **Lore**:  
-* *gibrish*
+*Myths speak of the Meiloorian as the fruit of the gods, granting extraordinary strength to those who consume it.*
   
 </details>
 
@@ -141,20 +135,19 @@ This Is A list of all the newly added items in Secrets Of Sand
 
 # ![broken wheel](https://github.com/user-attachments/assets/2264a8af-ecf3-488e-abec-5ae53eb0f008)
 
-
 # Item: **Brooken Wheel**
 
 **Description**:  
-* *Gibrish*
+*The Brooken Wheel is a crafting material used to repair ancient machines, But for now it is just Junk You can use it as furnace fuel.*
 
 **How to Obtain**:  
-* *Gibrish*
+*Found in Treasure sand (Common)*
 
 **Usage**:  
-* Used in crafting the **Brooken Wheel2**
+*Used as Fuel.*
 
 **Lore**:  
-* *gibrish*
+*Once part of an ancient transportation system, now broken and scattered across the land.*
   
 </details>
 
@@ -163,20 +156,19 @@ This Is A list of all the newly added items in Secrets Of Sand
 
 # ![slime oil](https://github.com/user-attachments/assets/a9633467-4844-464d-a99e-15e6be663127)
 
-
 # Item: **Slime Oil**
 
 **Description**:  
-* *Gibrish*
+*Slime Oil is a valuable fuel and crafting material.*
 
 **How to Obtain**:  
-* *Gibrish*
+*Collected from slimes in swamp biomes, It can also be gottem from Treasure sand loot.*
 
 **Usage**:  
-* Used in crafting the **Slime Oil2**
+*Used as fuel (10 items) and as an ingredient in potions Brewing.*
 
 **Lore**:  
-* *gibrish*
+*Extracted from the bodies of slimes, this oil burns longer than traditional fuels and is highly prized by alchemists.*
   
 </details>
 
@@ -185,20 +177,19 @@ This Is A list of all the newly added items in Secrets Of Sand
 
 # ![wood bark](https://github.com/user-attachments/assets/76d21c85-dd10-4f41-93ad-ea9027c67e36)
 
-
 # Item: **Wood Bark**
 
 **Description**:  
-* *Gibrish*
+*Wood Bark is a basic junk material.*
 
 **How to Obtain**:  
-* *Gibrish*
+*Drops from treasure sand loot*
 
 **Usage**:  
-* Used in crafting the **Wood Bark2**
+*Fuel (1 item)*
 
 **Lore**:  
-* *gibrish*
+*It is a junk meterial that drifted and withered in ocean for long periods of time then drifted ashore.*
   
 </details>
 
@@ -207,20 +198,19 @@ This Is A list of all the newly added items in Secrets Of Sand
 
 # ![sage flower](https://github.com/user-attachments/assets/d69bcca6-4ee0-4766-a8ce-e14e309c5677)
 
-
 # Item: **Sage Flower**
 
 **Description**:  
-* *Gibrish*
+*The Sage Flower is a rare potion ingredient that grants various effects at once.*
 
 **How to Obtain**:  
-* *Gibrish*
+*Found in Treasure sand rare and legendary.*
 
 **Usage**:  
-* Used in crafting the **Sage Flower2**
+*Used in brewing potions that grant fire resistance(120s), strength(60s), absorption(40s),resistance(100s) and night vision(60s)*
 
 **Lore**:  
-* *gibrish*
+*The Sage Flower first bloomed from the grave of a mighty powerful sage, It absorbed the powers of sage and blosomed.*
   
 </details>
 
@@ -229,20 +219,19 @@ This Is A list of all the newly added items in Secrets Of Sand
 
 # ![twisted hurv](https://github.com/user-attachments/assets/4c1eddde-880a-4129-bf87-bb59843a6ef5)
 
-
 # Item: **Twisted Hurb**
 
 **Description**:  
-* *Gibrish*
+*The Twisted Hurb is a unique herb that brews potions with both beneficial and harmful effects.*
 
 **How to Obtain**:  
-* *Gibrish*
+*Found in treasure sand loot.*
 
 **Usage**:  
-* Used in crafting the **Twisted Hurb2**
+*Used to brew potions that grant regeneration(80s) but also cause hunger(40s) and weakness(10s).*
 
 **Lore**:  
-* *gibrish*
+*The Twisted Hurb is known for its dual nature, offering healing at a price.*
   
 </details>
 
@@ -251,20 +240,19 @@ This Is A list of all the newly added items in Secrets Of Sand
 
 # ![sages brew](https://github.com/user-attachments/assets/eedebd91-f07b-4fa3-b0f9-a66c8ff643d4)
 
-
 # Item: **Sage's Brew**
 
 **Description**:  
-* *Gibrish*
+*Sage's Brew is a powerful potion that grants fire resistance, resistance, strength, absorption and night vission.*
 
 **How to Obtain**:  
-* *Gibrish*
+*Brewed using Sage Flower.*
 
 **Usage**:  
-* Used in crafting the **Sage's Brew2**
+*Drinking Sage's Brew grants fire resistance(120s), strength(60s), absorption(40s),resistance(100s) and night vision(60s)*
 
 **Lore**:  
-* *gibrish*
+*An ancient recipe passed down through generations, Sage's Brew is said to make one nearly invincible in battle.*
   
 </details>
 
@@ -273,20 +261,19 @@ This Is A list of all the newly added items in Secrets Of Sand
 
 # ![moon mix](https://github.com/user-attachments/assets/f87e4e32-dd60-4dcf-a60d-75bb110af2f4)
 
-
 # Item: **Moon Mix**
 
 **Description**:  
-* *Gibrish*
+*Moon Mix is a potion that enhances jumping and speed.*
 
 **How to Obtain**:  
-* *Gibrish*
+*Brewed using Slime Oil.*
 
 **Usage**:  
-* Used in crafting the **Moon Mix2**
+*Drinking Moon Mix grants jump boost(120s) and speed effects(120s).*
 
 **Lore**:  
-* *gibrish*
+*This mysterious potion is said to be infused with the power of the moon, allowing its drinker to leap great distances and move swiftly.*
   
 </details>
 
@@ -299,16 +286,15 @@ This Is A list of all the newly added items in Secrets Of Sand
 # Item: **Twisted Hurb Potion**
 
 **Description**:  
-* *Gibrish*
+* *A potin that grants healing but at a cost*
 
 **How to Obtain**:  
-* *Gibrish*
+* *Brewed using a twisted hurb*
 
 **Usage**:  
-* Used in crafting the **Twisted Hurb Potion2**
+* Grants Regenration(80s) hunger(40s) and weakness(10) effects.
 
 **Lore**:  
-* *gibrish*
+* *The drakness currupted this hurb but not completly*
   
 </details>
-
