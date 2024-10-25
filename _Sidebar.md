@@ -20,7 +20,7 @@
 
 ## Miscellaneous
 - [Lore / Story](lore.md)
-- [Gallery](gallery.md)
+- [Gallery](https://github.com/Birds-Unite/Secrets-Of-Sand/wiki/Images)
 - [Tutorials](tutorials.md)
 - [Links](links.md)
 - [Community Page](community.md)
