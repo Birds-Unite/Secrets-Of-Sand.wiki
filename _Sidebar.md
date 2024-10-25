@@ -6,7 +6,7 @@
 - [Getting Started](https://github.com/Birds-Unite/Secrets-Of-Sand/wiki/Getting-Started)
 - [Features](https://github.com/Birds-Unite/Secrets-Of-Sand/wiki/Features)
     - [Crafting Recipes](crafting-recipes.md)
-    - [Items](items.md)
+    - [Items](https://github.com/Birds-Unite/Secrets-Of-Sand/wiki/items)
     - [Blocks](blocks.md)
     - [Armor & Weapons](armor-weapons.md)
     - [Potions & Effects](potions-effects.md)
