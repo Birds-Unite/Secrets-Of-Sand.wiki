@@ -1,4 +1,4 @@
-# Secrets of the Sand Addon - Installation Guide (Links are not added yet)
+# Secrets of the Sand Addon - Installation Guide
 
 Welcome to the installation guide for the *Secrets of the Sand* addon! Follow these steps to get the addon up and running in Minecraft Bedrock Edition.
 
@@ -10,7 +10,7 @@ Welcome to the installation guide for the *Secrets of the Sand* addon! Follow th
 
 ### 1. Download the Addon
 1. Go to the official download link for the *Secrets of the Sand* addon:
-    - [Download Secrets of the Sand](#) (Replace with actual download link)
+    - [Download Secrets of the Sand](https://modbay.org/mods/3268-secrets-of-sand.html)
 2. Download the `.mcaddon` file to your device. This file contains both the Resource and Behavior packs.
 
 ### 2. Importing the Addon into Minecraft
@@ -57,9 +57,9 @@ Once the packs are applied:
     - Try creating a new world and reapplying the addon.
 
 ## Need Help?
-If you encounter any issues or have questions, feel free to reach out via:
-- [Support Page](#) (Replace with support link)
-- [Community Forum](#) (Replace with community forum link)
+If you encounter any issues or have questions, feel free to reach out:
+- [Create an issue](https://github.com/Birds-Unite/Secrets-Of-Sand/issues)
+- [Contact EMail](mailto:contact.peskybirds@gmail.com)
 
 ---
 
