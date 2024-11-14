@@ -15,8 +15,6 @@ This project is licensed under the **Fair Use License**. You may use portions of
 
 ## 🔗 Useful Links
 
-- [Project Wiki](https://github.com/your-username/your-repository/wiki)
-- [Documentation](https://github.com/your-username/your-repository/docs)
 - [Changelog](https://github.com/your-username/your-repository/CHANGELOG.md)
 
 ---
