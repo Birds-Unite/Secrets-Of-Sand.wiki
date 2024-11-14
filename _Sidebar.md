@@ -8,7 +8,7 @@
     - [Crafting Recipes](crafting-recipes.md)
     - [Items](https://github.com/Birds-Unite/Secrets-Of-Sand/wiki/items)
     - [Blocks](blocks.md)
-    - [Armor & Weapons](armor-weapons.md)
+    - [Weapons](armor-weapons.md)
     - [Potions & Effects](potions-effects.md)
     - [Loot Tables](loot-tables.md)
 
