@@ -15,7 +15,7 @@
 ## Support and Development
 - [Changelog / Updates](changelog.md)
 - [Frequently Asked Questions (FAQ)](faq.md)
-- [Bug Reports / Issues](bugs.md)
+- [Bug Reports / Issues](https://github.com/Birds-Unite/Secrets-Of-Sand/issues)
 - [Credits](credits.md)
 
 ## Miscellaneous
