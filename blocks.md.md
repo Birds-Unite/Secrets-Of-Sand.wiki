@@ -35,10 +35,3 @@ This is the ultimate treasure sand, extremely rare to find in the world but can 
 ![Legendary Treasure Sand](https://modbay.org/uploads/posts/2024-10/medium/secrets-of-sand-legendary-treasure-sand.png)
 
 </details>
-
-<details>
-<summary>Loot Tables</summary>
-
-![Loot Tables](https://modbay.org/uploads/posts/2024-10/secrets-of-sand-loot-tables.png)
-
-</details>
