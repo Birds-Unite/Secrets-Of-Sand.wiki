@@ -2,8 +2,7 @@
 
 This Is A list of all the newly added items in Secrets Of Sand
 
-<details>
-<summery>Item List</summery>
+Item List
 <details>
 <summary>Soul Essence</summary>
 
