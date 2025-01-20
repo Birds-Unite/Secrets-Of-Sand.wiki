@@ -25,3 +25,10 @@
 ![twisted hurv](https://github.com/user-attachments/assets/4c1eddde-880a-4129-bf87-bb59843a6ef5)
 
 ![wood bark](https://github.com/user-attachments/assets/76d21c85-dd10-4f41-93ad-ea9027c67e36)
+
+![pack_icon](https://github.com/user-attachments/assets/eac2e027-3aec-4d9a-ae14-2f2ac45277d0)
+
+![Sage Flower Details](https://github.com/user-attachments/assets/bf2ae972-7d9b-4ec4-99fe-1beda003f3a7)
+
+
+
